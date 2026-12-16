@@ -7,10 +7,10 @@ Open the Jarvis file using Windows Terminal. ,,,, then....
 Type Command :>
 =================
 
-$ pthon tanvir.py
+    python tanvir.py
 
 
 
 
 
-                             OK  DONE  Your Jarvis Now Started 
+  < OK  DONE  Your Jarvis Now Started >
